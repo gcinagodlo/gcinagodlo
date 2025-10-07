@@ -1,4 +1,4 @@
-# 👋 Hi, I’m Gcina Sinovuyo Godlo  
+# 👋 Hi, I’m Gcina   
 
 🎓 Final-year **BSc IT (Software Engineering)** student | 💻 Aspiring **Java Developer** | 🌍 Based in Johannesburg, South Africa  
 
